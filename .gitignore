@@ -1,0 +1,11 @@
+# Build output
+build/
+
+# Compiled files
+*.o
+*.a
+*.so
+*.out
+
+# Editor files
+.vscode/
